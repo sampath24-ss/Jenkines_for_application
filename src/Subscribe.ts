@@ -22,6 +22,7 @@ async function processQueue() {
 
             redis.publisher.publish("todo_events", JSON.stringify({ 
                 type: "TODO_PROCESSED", 
+                payload: inserted
                 payload: inserted 
             }));
 
